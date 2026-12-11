@@ -1,0 +1,38 @@
+# Atemschutz-Verwaltung – Downloads
+
+Programm für den Atemschutzwart (Windows und Mac) und die App für Atemschutzüberwachung, ASLT und Werkstatt (Android
+und Windows-Laptop). Beschreibung mit Bildern: <https://apps.lugerfarm.com/atemschutz/>
+
+Hier liegen nur die fertigen Pakete, unter [Releases](../../releases/latest).
+
+## Dateien eines Releases
+
+| Datei | Wofür |
+|---|---|
+| `Atemschutz-Setup-<version>.exe` | Programm für Windows 10 und 11 (64 Bit), mit eingebauter Datenbank |
+| `Atemschutz-<version>-windows-x64.zip` | dasselbe ohne Setup: auspacken, `Atemschutz.exe` starten |
+| `Atemschutz-<version>-macos-arm64.dmg` | Programm für Macs mit Apple-Chip (M1 und neuer), ab macOS 12 |
+| `Atemschutz-<version>-macos-x64.dmg` | Programm für Macs mit Intel-Prozessor, ab macOS 12 |
+| `Atemschutz-App-<version>.apk` | App für Android ab 8.0 |
+| `Atemschutz-App-Setup-<version>.exe` | App für einen Windows-Laptop |
+| `Atemschutz-App-<version>-windows-x64.zip` | dasselbe ohne Setup |
+| `Atemschutz-Mobil-Dienst-Setup-<version>.exe` | Mobil-Dienst als Windows-Dienst: verbindet die Apps mit der Datenbank, auch bei geschlossenem Programm |
+| `Atemschutz-Mobil-Dienst-<version>-windows-x64.zip` | dasselbe ohne Setup |
+| `SHA256SUMS` | Prüfsummen: `sha256sum -c SHA256SUMS` |
+
+Für iPhone und iPad gibt es die App im österreichischen App Store:
+[Atemschutz OOE](https://apps.apple.com/at/app/atemschutz-ooe/id6843948946).
+
+## Erstes Öffnen
+
+**Windows:** Die Setups sind nicht signiert, Windows warnt deshalb: „Weitere Informationen“ und dann „Trotzdem
+ausführen“ wählen. Neue Versionen über die alte installieren, die Daten bleiben.
+
+**Mac:** Disk-Image öffnen und „Atemschutz-Verwaltung“ auf „Programme“ ziehen. Das Programm ist nicht bei Apple
+notarisiert, macOS blockiert es deshalb beim ersten Öffnen: „Fertig“ wählen, dann in den Systemeinstellungen unter
+„Datenschutz & Sicherheit“ ganz unten „Dennoch öffnen“. Nach jedem Update ist das einmal nötig.
+
+Die Atemschutz-Verwaltung ist ein eigenständiges Projekt und kein Angebot einer Behörde oder eines
+Feuerwehrverbandes.
+
+© David Luger
