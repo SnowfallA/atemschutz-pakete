@@ -42,4 +42,5 @@ Flathub dazu.
 Die Atemschutz-Verwaltung ist ein eigenständiges Projekt und kein Angebot einer Behörde oder eines
 Feuerwehrverbandes.
 
-© David Luger
+© David Luger. Es gelten die [Nutzungsbedingungen](NUTZUNGSBEDINGUNGEN.txt), sie liegen jedem Paket bei. Versionen bis 2.16.0 stehen
+unter der EUPL-1.2.
