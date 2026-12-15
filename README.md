@@ -1,9 +1,25 @@
 # Atemschutz-Verwaltung – Downloads
 
-Programm für den Atemschutzwart (Windows, Mac und Linux) und die App für Atemschutzüberwachung, ASLT und Werkstatt (Android
-und Windows-Laptop). Beschreibung mit Bildern: <https://apps.lugerfarm.com/atemschutz/>
+Programm für den Atemschutzwart einer Feuerwehr (Windows, Mac, Linux) und die App für Atemschutzüberwachung, ASLT und
+Werkstatt (Android, Windows-Laptop). Hier liegen nur die fertigen Pakete, unter [Releases](../../releases/latest).
+Beschreibung mit Bildern: <https://apps.lugerfarm.com/atemschutz/>
 
-Hier liegen nur die fertigen Pakete, unter [Releases](../../releases/latest).
+## Installieren
+
+**Windows:** `Atemschutz-Setup-<version>.exe` ausführen. Das Setup ist nicht signiert, Windows warnt deshalb:
+„Weitere Informationen“, dann „Trotzdem ausführen“.
+
+**Mac:** Disk-Image öffnen und „Atemschutz-Verwaltung“ auf „Programme“ ziehen. Das Programm ist nicht bei Apple
+notarisiert, macOS blockiert es beim ersten Öffnen: „Fertig“ wählen, dann in den Systemeinstellungen unter
+„Datenschutz & Sicherheit“ ganz unten „Dennoch öffnen“. Nach jedem Update ist das einmal nötig.
+
+**Linux:** `flatpak install --user Atemschutz-<version>.flatpak`. Beim ersten Mal lädt Flatpak die GNOME-Laufzeit von
+Flathub dazu.
+
+**App:** Android: die APK laden und öffnen. iPhone und iPad: [Atemschutz OOE](https://apps.apple.com/at/app/atemschutz-ooe/id6843948946)
+im österreichischen App Store. Gekoppelt wird im Programm unter Einstellungen → Mobile Geräte.
+
+Neue Versionen über die alte installieren, die Daten bleiben. Programm und Mobil-Dienst gehören auf denselben Stand.
 
 ## Dateien eines Releases
 
@@ -21,23 +37,10 @@ Hier liegen nur die fertigen Pakete, unter [Releases](../../releases/latest).
 | `Atemschutz-Mobil-Dienst-<version>-windows-x64.zip` | dasselbe ohne Setup |
 | `SHA256SUMS` | Prüfsummen: `sha256sum -c SHA256SUMS` |
 
-Für iPhone und iPad gibt es die App im österreichischen App Store:
-[Atemschutz OOE](https://apps.apple.com/at/app/atemschutz-ooe/id6843948946).
+Fehlen in einem Release die Disk-Images für den Mac, gelten die des vorigen Releases.
 
 Der Mobil-Dienst für Linux-Server und Proxmox liegt in einem eigenen Repository:
 [atemschutz-mobil-dienst](https://github.com/SnowfallA/atemschutz-mobil-dienst).
-
-## Erstes Öffnen
-
-**Windows:** Die Setups sind nicht signiert, Windows warnt deshalb: „Weitere Informationen“ und dann „Trotzdem
-ausführen“ wählen. Neue Versionen über die alte installieren, die Daten bleiben.
-
-**Mac:** Disk-Image öffnen und „Atemschutz-Verwaltung“ auf „Programme“ ziehen. Das Programm ist nicht bei Apple
-notarisiert, macOS blockiert es deshalb beim ersten Öffnen: „Fertig“ wählen, dann in den Systemeinstellungen unter
-„Datenschutz & Sicherheit“ ganz unten „Dennoch öffnen“. Nach jedem Update ist das einmal nötig.
-
-**Linux:** `flatpak install --user Atemschutz-<version>.flatpak`. Beim ersten Mal lädt Flatpak die GNOME-Laufzeit von
-Flathub dazu.
 
 Die Atemschutz-Verwaltung ist ein eigenständiges Projekt und kein Angebot einer Behörde oder eines
 Feuerwehrverbandes.
